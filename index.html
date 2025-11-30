@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Victory Space</title>
+  <meta name="description" content="Victory Space — empowering teams with modern solutions." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="assets/logo.png" alt="Victory Space logo" class="brand-logo" />
+        <span class="brand-name">Victory Space</span>
+      </a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>We help you ship polished, human-centered products</h1>
+        <p>Victory Space partners with teams to design, build, and scale digital experiences that users love.</p>
+        <a href="#contact" class="btn btn-primary">Work with us</a>
+      </div>
+      <div class="hero-bg"></div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Victory Space</h2>
+        <p>We combine strategy, design, and engineering to deliver measurable outcomes. From rapid prototypes to production-grade platforms, we meet you where you are.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container cards">
+        <article class="card">
+          <h3>Product strategy</h3>
+          <p>Prioritize features, define KPIs, and align roadmaps around user value.</p>
+        </article>
+        <article class="card">
+          <h3>UX & UI design</h3>
+          <p>Inclusive, accessible interfaces with a clean visual system that scales.</p>
+        </article>
+        <article class="card">
+          <h3>Web development</h3>
+          <p>Fast, secure, and maintainable sites built with modern tooling.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Tell us about your project and timeline. We’ll reply within 1–2 business days.</p>
+        <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+          <div class="grid">
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+          </div>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send</button>
+        </form>
+        <p class="contact-alt">Prefer email? hello@victoryspace.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Victory Space. All rights reserved.</p>
+      <div class="social">
+        <a href="https://linkedin.com/company/victoryspace" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/yourusername/victory-space" aria-label="GitHub">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
